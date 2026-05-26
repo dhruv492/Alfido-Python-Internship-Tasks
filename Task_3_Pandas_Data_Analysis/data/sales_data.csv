@@ -1,0 +1,17 @@
+order_id,date,region,category,product,quantity,unit_price
+1001,2026-01-05,North,Electronics,Mouse,5,450
+1002,2026-01-06,South,Stationery,Notebook,12,45
+1003,2026-01-07,East,Electronics,Keyboard,3,900
+1004,2026-01-07,West,Books,Python Guide,4,550
+1005,2026-01-08,North,Stationery,Pen,30,10
+1006,2026-01-09,South,Electronics,Monitor,2,7200
+1007,2026-01-10,East,Books,Data Science Handbook,,800
+1008,2026-01-11,West,Stationery,Marker,15,
+1009,2026-01-12,North,Electronics,USB Cable,-4,150
+1010,2026-01-13,South,Books,AI Basics,6,650
+1011,2026-01-14,East,Stationery,Folder,20,25
+1012,2026-01-15,West,Electronics,Webcam,invalid,1800
+1013,2026-01-16,North,Books,Machine Learning Notes,3,900
+1014,2026-01-17,South,Stationery,Highlighter,10,35
+1015,2026-01-18,East,Electronics,Laptop Stand,7,1250
+
